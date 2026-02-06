@@ -1,0 +1,10 @@
+C:\Ходжаева ПР-21\Student_work\Student_work\bin\Debug\Student_work.exe.config
+C:\Ходжаева ПР-21\Student_work\Student_work\bin\Debug\Student_work.exe
+C:\Ходжаева ПР-21\Student_work\Student_work\bin\Debug\Student_work.pdb
+C:\Ходжаева ПР-21\Student_work\Student_work\obj\Debug\Student_work.csproj.AssemblyReference.cache
+C:\Ходжаева ПР-21\Student_work\Student_work\obj\Debug\Student_work.Form1.resources
+C:\Ходжаева ПР-21\Student_work\Student_work\obj\Debug\Student_work.Properties.Resources.resources
+C:\Ходжаева ПР-21\Student_work\Student_work\obj\Debug\Student_work.csproj.GenerateResource.cache
+C:\Ходжаева ПР-21\Student_work\Student_work\obj\Debug\Student_work.csproj.CoreCompileInputs.cache
+C:\Ходжаева ПР-21\Student_work\Student_work\obj\Debug\Student_work.exe
+C:\Ходжаева ПР-21\Student_work\Student_work\obj\Debug\Student_work.pdb
